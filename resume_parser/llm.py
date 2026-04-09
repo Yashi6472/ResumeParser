@@ -3,7 +3,7 @@ import os
 from groq import Groq
 
 def build_prompt(text):
-    return f"""
+    return f"""   
 You are a resume parser AI.
 
 Extract the following details:
@@ -27,6 +27,8 @@ Return ONLY JSON in this format:
 Resume:
 {text}
 """
+
+""" connects to the Groq AI service"""
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
